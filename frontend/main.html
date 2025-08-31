@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hangman Game</title>
+    <link rel="stylesheet" href="styles.css">
+    <canvas id="hangmanCanvas" width="300" height="300"></canvas>
+</head>
+<body>
+  <button class="hint-icon" onclick="handleHint()">💡</button>
+    <button id="muteBtn" class="mute-button">🔊</button>
+    <div class="menu-container">
+    <button class="menu-button" onclick="toggleMenu()">☰</button>
+    <div id="menu-options" class="menu-options">
+      <div class="menu-section">
+        <label for="category">Category:</label>
+        <select id="category">
+          <option value="random">Random</option>
+          <option value="animals">Animals & Birds</option>
+          <option value="movies">Movies</option>
+          <option value="fruits">Fruits & Veggies</option>
+          <option value="sports">Sports</option>
+          <option value="country">Countries</option>
+          <option value="tech">Programming Languages</option>
+        </select>
+      </div>
+
+      <div class="menu-section">
+        <label for="difficulty">Difficulty:</label>
+        <select id="difficulty">
+          <option value="easy">Easy</option>
+          <option value="hard">Medium</option>
+          <option value="timed">Hard</option>
+        </select>
+      </div>
+
+      <div class="menu-section">
+  <button id="apply-settings-btn">Apply</button>
+</div>
+    </div>
+  </div>
+    <div class="game-container">
+        <h1>HANGMAN</h1>
+        <div id="hint-box" class="cloud" style="display:none;"></div>
+
+        <p class="no-theme-effect">Attempts Left: <span id="attempts-left" >5</span></p>
+        <div id="word-display" class="no-theme-effect"></div>
+        <div id="letter-buttons"></div>
+        <button id="restart-btn" onclick="restartGame()">Restart Game</button>
+        <p id="game-message" class="game-message"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
